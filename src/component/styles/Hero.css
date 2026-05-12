@@ -1,0 +1,35 @@
+.Hero-container {
+  width: 100%;
+  height: 70vh;
+  background-color: rgb(223, 255, 192);
+}
+.Hero-component {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+.Hero-right {
+  width: 50%;
+  height: 100%;
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.Hero-right-text {
+  width: 40%;
+  height: 30%;
+  /* background-color: yellow; */
+  h3 {
+    color: rgb(50, 189, 50);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+  }
+}
+.Hero-left {
+  width: 50%;
+  height: 100%;
+  /* background-color: greenyellow; */
+}
